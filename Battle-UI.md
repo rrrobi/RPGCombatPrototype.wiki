@@ -2,7 +2,7 @@
 
 ## Battle interface Flow
 
-1. Friendlies Panel - Contains button/panel for each friendly (flashes when character ready to act)
+1. Friendly Panel - Contains button/panel for each friendly (flashes when character ready to act)
 2. On Character button click, action panel appears, giving options for that character.
 * A) On Attack button click (from action panel), Enemy Panel appears to select target. (to Damage/buff)
 
