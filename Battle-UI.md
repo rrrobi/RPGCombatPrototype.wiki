@@ -7,3 +7,5 @@
 * A) On Attack button click (from action panel), Enemy Panel appears to select target. (to Damage/buff)
 
 * B) On Support button click (from action panel), Friendly Panel reappears to select target. (to heal/buff)
+
+Undo/Back button always available to go back to previous panel.
