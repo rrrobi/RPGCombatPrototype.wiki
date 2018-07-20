@@ -2,14 +2,15 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Give monsters HP, and the ability to lose it.
-2. Have monsters disappear when dead.
-3. Have UI update according to dead monsters
-4. 3 different monsters
-5. Add Hero
-6. Lose if Hero Dies
-7. talk to Mizh About getting involved on the artwork
-8. Start on Dungeon Gen Demo
+1. Add back Button + functionality to UI
+2. Give monsters HP, and the ability to lose it.
+3. Have monsters disappear when dead.
+4. Have UI update according to dead monsters
+5. 3 different monsters
+6. Add Hero
+7. Lose if Hero Dies
+8. talk to Mizh About getting involved on the artwork
+9. Start on Dungeon Gen Demo
 
 Replace List
 1. Temp UI windows (don't have permission to use)
