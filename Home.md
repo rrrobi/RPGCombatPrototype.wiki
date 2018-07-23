@@ -17,6 +17,5 @@ Replace List
 3. battlefield art (Its shit)
 
 Refactor List
-1. DeClutter debug log comments from AI attacks
-2. Correct Layout positioning for Friendly/Action and Enemy panels
-3. Add Debug log to track UI/button actions
+1. Correct Layout positioning for Friendly/Action and Enemy panels
+2. Rework access/interaction between Combat manager/BattleUIController/Monster classes
