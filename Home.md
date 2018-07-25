@@ -2,16 +2,16 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Have monsters disappear when dead.
-2. Have UI update according to dead monsters
-3. 3 different monsters
-4. Add Hero
-5. Lose if Hero Dies
+1. Refactor Event CallBack system
+2. 3 different monsters
+3. Add Hero
+4. Lose if Hero Dies
+5. Win if all Enemies die
 6. talk to Mizh About getting involved on the artwork
 7. Start on Dungeon Gen Demo
 
 Replace List
-1. Temp UI windows (don't have permission to use)
+1. Temp UI windows (don't own the rights to these)
 2. Monster art (its shit)
 3. battlefield art (Its shit)
 
