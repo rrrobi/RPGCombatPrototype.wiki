@@ -4,11 +4,12 @@ Welcome to the RPGCombatPrototype wiki!
 
 1. 3 different monsters
 2. Config file for monsters
-3. Add Hero
-4. Lose if Hero Dies
-5. Win if all Enemies die
-6. talk to Mizh About getting involved on the artwork
-7. Start on Dungeon Gen Demo
+3. Config file for abilities
+4. Add Hero
+5. Lose if Hero Dies
+6. Win if all Enemies die
+7. talk to Mizh About getting involved on the artwork
+8. Start on Dungeon Gen Demo
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
