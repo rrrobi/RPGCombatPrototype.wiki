@@ -2,8 +2,8 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. 3 different monsters
-2. Config file for abilities
+1. Fix UI Button Confusion, wrong button's being destroyed on monster death
+2. 3 different monsters
 3. Add Hero
 4. Lose if Hero Dies
 5. Win if all Enemies die
