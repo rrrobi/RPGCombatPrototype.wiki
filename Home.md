@@ -2,12 +2,11 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. 3 different monsters
-2. Add Hero
-3. Lose if Hero Dies
-4. Win if all Enemies die
-5. talk to Mizh About getting involved on the artwork
-6. Start on Dungeon Gen Demo
+1. Add Hero
+2. Lose if Hero Dies
+3. Win if all Enemies die
+4. talk to Mizh About getting involved on the artwork
+5. Start on Dungeon Gen Demo
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
