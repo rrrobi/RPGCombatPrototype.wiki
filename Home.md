@@ -3,10 +3,9 @@ Welcome to the RPGCombatPrototype wiki!
 # TODO List
 
 1. Split off Hero to work separate from Monsters
-2. Win if all Enemies die
-3. Add Hero ability to summon Demon
-4. talk to Mizh About getting involved on the artwork
-5. Start on Dungeon Gen Demo
+2. Add Hero ability to summon Demon
+3. talk to Mizh About getting involved on the artwork
+4. Start on Dungeon Gen Demo
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
