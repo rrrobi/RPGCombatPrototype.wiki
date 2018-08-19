@@ -2,11 +2,10 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Refactor UI to Target panel as opposed to Enemy Panel
-2. Add functionality for target panel to point to Enemy/Freindly/Empty slot depending on ability type
-3. Add Hero ability to summon Demon
-4. talk to Mizh About getting involved on the artwork
-5. Start on Dungeon Gen Demo
+1. Add functionality for target panel to point to Enemy/Freindly/Empty slot depending on ability type
+2. Add Hero ability to summon Demon
+3. talk to Mizh About getting involved on the artwork
+4. Start on Dungeon Gen Demo
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
