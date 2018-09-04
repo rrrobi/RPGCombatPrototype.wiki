@@ -2,10 +2,9 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Edit Ability Json to Contain summon demon Index
-2. talk to Mizh About getting involved on the artwork
-3. Start on Dungeon Gen Demo
-4. Add functionality to Support abilities
+1. talk to Mizh About getting involved on the artwork
+2. Start on Dungeon Gen Demo
+3. Add functionality to Support abilities
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
