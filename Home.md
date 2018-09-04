@@ -13,4 +13,3 @@ Replace List
 
 Refactor List
 1. Correct Layout positioning for Friendly/Action and Enemy panels
-2. Rework access/interaction between Combat manager/BattleUIController/Monster classes
