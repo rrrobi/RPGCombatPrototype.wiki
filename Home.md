@@ -4,11 +4,10 @@ Welcome to the RPGCombatPrototype wiki!
 
 1. talk to Mizh About getting involved on the artwork
 2. Have 'Ready' Characters stop glowing when one has been clicked or if they are on CD
-3. Replace Friendly panel with Clicking on 'Ready' Charcters
-4. Have Eligible targets Glow and Stop glowing appropriately 
-5. Replace Target panel with clicking on Eligible targets on the battle map
-6. Start on Dungeon Gen Demo
-7. Add functionality to Support abilities
+3. Show/Update health info for Friendlies
+4. Fix Crash when selected character dies before ability can be used.
+5. Start on Dungeon Gen Demo
+6. Add functionality to Support abilities
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
@@ -16,4 +15,4 @@ Replace List
 3. battlefield art (Its shit)
 
 Refactor List
-1. Correct Layout positioning for Friendly/Action and Enemy panels
+1. Correct Layout positioning for Action panel
