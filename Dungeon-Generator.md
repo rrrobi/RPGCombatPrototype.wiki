@@ -5,3 +5,6 @@
 
 Each floor contains at least one up and down stairs.
 With exception of first and last floor, which contain a 'Start' and 'Goal'
+
+## TODO List
+1. Research Dungeon generation methods
