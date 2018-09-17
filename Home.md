@@ -2,9 +2,8 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Fix Crash when selected character dies before ability can be used.
-2. Start on Dungeon Gen Demo
-3. Add functionality to Support abilities
+1. Start on Dungeon Gen Demo
+2. Add functionality to Support abilities
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
