@@ -2,8 +2,12 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Start on Dungeon Gen Demo
-2. Add functionality to Support abilities
+1. DungeonGen Demo
+2. Integrate dungeon Gen into Main project
+3. Dungeon Rooms Trigger Battle
+4. Stats persistent from battle to battle
+5. Add functionality to Support abilities
+6. Prototype more battle types (branches)
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
