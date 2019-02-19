@@ -7,5 +7,4 @@ Each floor contains at least one up and down stairs.
 With exception of first and last floor, which contain a 'Start' and 'Goal'
 
 ## TODO List
-1. Implement into Main project
-2. Add doors?
+1. Add doors?
