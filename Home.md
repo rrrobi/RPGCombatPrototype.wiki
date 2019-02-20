@@ -2,8 +2,8 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Split off Dungeon Code to DungeonManager script
-2. Moving dungeon character around dungeon
+1. Moving dungeon character around dungeon
+2. Walls of dungeon block movement
 3. In Dungeon Character can interact with Room Cache's to Trigger Battle
 4. Stats persistent from battle to battle
 5. Add functionality to Support abilities
