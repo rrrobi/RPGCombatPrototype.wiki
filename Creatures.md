@@ -33,3 +33,16 @@ With the possible Exception of a few Enemies/allies which may be used for story 
 * Slow attacks
 * High health
 
+### Equine
+
+### Golem
+* High combat levels
+* Slow Mana Regen
+* High Mana store
+* Slow attacks
+* High health
+* Many can 'Evolve' by spending Time active with the player, Juvenile -> Adolescent -> Adult
+* Rumors exist of Ancient Golems.
+
+### Sludge
+* 
