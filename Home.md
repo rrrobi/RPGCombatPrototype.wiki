@@ -2,7 +2,7 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. In Dungeon Character can interact with Room Cache's to Trigger Battle
+1. Combat scene to revert back to dungeon scene (keep the same place)
 2. Stats persistent from battle to battle
 3. Add functionality to Support abilities
 4. Implement AOE/Cleeve/Pierce attacks
