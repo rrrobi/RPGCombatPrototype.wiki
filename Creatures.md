@@ -1,0 +1,35 @@
+With the possible Exception of a few Enemies/allies which may be used for story reasons, ALL creatures fighting with/ against the player are 'demons' pulled from another realm.
+
+*Work in progress, this only represents my current thoughts on how the game world works, this will likely change after prototyping*
+
+## Mechanics
+* Creatures available to the player are restrinted by player level, eg, level 5 player can used 1 lvl 5 creature or 5 level 1s.
+* Creature in use by the player will effect how much 'Mana' store and Regen the player has at his/her disposal for magic.
+* Some creatures can be useful outside of combat eg. scout/mount/tracker
+
+## Creature Types
+
+### Insect
+* Low Combat levels
+* Fast Mana regen
+* Low total mana store
+* Fast attacks
+* low health
+* Many can 'evolve' by combining multiple into 'swarm'
+* Most make excellent scouts
+
+### Canine
+* Medium combat levels
+* Meduim-Fast Mana Regen
+* Medium Mana store
+* Medium-fast Attacks
+* Medium Health
+* Trackers?? some larger could be mounts.
+
+### Reptile
+* Wide range of combat levels
+* Slow mana regen
+* High mana store
+* Slow attacks
+* High health
+
