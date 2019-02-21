@@ -2,14 +2,12 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
-1. Moving dungeon character around dungeon
-2. Walls of dungeon block movement
-3. In Dungeon Character can interact with Room Cache's to Trigger Battle
-4. Stats persistent from battle to battle
-5. Add functionality to Support abilities
-6. Implement AOE/Cleeve/Pierce attacks
-7. Add graphic feedback for attacks 
-8. Prototype more battle types (branches)
+1. In Dungeon Character can interact with Room Cache's to Trigger Battle
+2. Stats persistent from battle to battle
+3. Add functionality to Support abilities
+4. Implement AOE/Cleeve/Pierce attacks
+5. Add graphic feedback for attacks 
+6. Prototype more battle types (branches)
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
