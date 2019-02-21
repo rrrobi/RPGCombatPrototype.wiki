@@ -7,7 +7,9 @@ Welcome to the RPGCombatPrototype wiki!
 3. In Dungeon Character can interact with Room Cache's to Trigger Battle
 4. Stats persistent from battle to battle
 5. Add functionality to Support abilities
-6. Prototype more battle types (branches)
+6. Implement AOE/Cleeve/Pierce attacks
+7. Add graphic feedback for attacks 
+8. Prototype more battle types (branches)
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
