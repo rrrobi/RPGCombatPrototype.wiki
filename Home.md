@@ -3,7 +3,7 @@ Welcome to the RPGCombatPrototype wiki!
 # TODO List
 
 1. Add fixed, restricted number of demon allies to call upon
-2. Stats persistent from battle to battle
+2. Demon stats persistent from battle to battle
 3. Add functionality to Support abilities
 4. Implement AOE/Cleeve/Pierce attacks
 5. Add graphic feedback for attacks 
