@@ -11,6 +11,7 @@ With the possible Exception of a few Enemies/allies which may be used for story 
 
 Str - Strength
 Agi - Agility
+Per - Perception
 Vit - Vitality
 End - Endurance
 Tgh - Toughness
@@ -20,6 +21,7 @@ Met - Metabolism
 * Physical Damage  - Str
 * Magic Damage     - Mys
 * Attack Speed     - Agi
+* Detection        - Per
 * Health pool      - Vit
 * Mana pool        - End
 * Mana Regen       - Met
