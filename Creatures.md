@@ -7,6 +7,25 @@ With the possible Exception of a few Enemies/allies which may be used for story 
 * Creature in use by the player will effect how much 'Mana' store and Regen the player has at his/her disposal for magic.
 * Some creatures can be useful outside of combat eg. scout/mount/tracker
 
+## Creature Attributes
+
+Str - Strength
+Agi - Agility
+Vit - Vitality
+End - Endurance
+Tgh - Toughness
+Mys - Mystic
+Met - Metabolism
+
+* Physical Damage  - Str
+* Magic Damage     - Mys
+* Attack Speed     - Agi
+* Health pool      - Vit
+* Mana pool        - End
+* Mana Regen       - Met
+* Damage Resist    - Tgh
+* Magic Resist     - Mys
+
 ## Creature Types
 
 ### Insect
