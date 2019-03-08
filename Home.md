@@ -2,6 +2,8 @@ Welcome to the RPGCombatPrototype wiki!
 
 # TODO List
 
+Check if can make Json class variables, hp, ability1, etc priavte without breaking it.
+
 1. Add pool of summon-able demons
 2. Demon stats persistent from battle to battle
 3. Add Gold reward from Battles
