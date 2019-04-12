@@ -4,16 +4,15 @@ Welcome to the RPGCombatPrototype wiki!
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
 
-1. CharacterData classes must used AbilityInfo, rather than a string Key to match against.
-2. Add pool of summon-able demons
-3. Demon stats persistent from battle to battle
-4. Add Gold reward from Battles
-5. Add Save Game functionality
-6. Down stairs generate a new dungeon floor
-7. Add functionality to Support abilities
-8. Implement AOE/Cleeve/Pierce attacks
-9. Add graphic feedback for attacks 
-10. Prototype more battle types (branches)
+1. Add pool of summon-able demons
+2. Demon stats persistent from battle to battle
+3. Add Gold reward from Battles
+4. Add Save Game functionality
+5. Down stairs generate a new dungeon floor
+6. Add functionality to Support abilities
+7. Implement AOE/Cleeve/Pierce attacks
+8. Add graphic feedback for attacks 
+9. Prototype more battle types (branches)
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
