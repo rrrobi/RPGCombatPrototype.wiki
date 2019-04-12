@@ -22,3 +22,7 @@ Replace List
 
 Refactor List
 1. Correct Layout positioning for Action panel
+
+List<GameObject> PlayerCharacters - currently added to 'OnSummon', change this to be set up 'OnBattleStart' to include comprehensive list of all monsters the Hero has in party.
+THEN
+'PlayerCharacters' can then be used to update stats as battle progresses, and pass the updated starts back to 'GameManager' when the battle ends.
