@@ -4,7 +4,7 @@ Welcome to the RPGCombatPrototype wiki!
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
 
-1. Additional floors grow in difficulty level
+1. TODO Pass
 2. Add functionality to Support abilities
 3. Implement AOE/Cleeve/Pierce attacks
 4. Add graphic feedback for attacks 
