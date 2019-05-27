@@ -9,7 +9,8 @@ Welcome to the RPGCombatPrototype wiki!
 3. Implement AOE/Cleeve/Pierce attacks
 4. Add graphic feedback for attacks 
 5. Add Save Game functionality
-6. Prototype more battle types (branches)
+6. TODO Pass
+7. Prototype more battle types (branches)
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
