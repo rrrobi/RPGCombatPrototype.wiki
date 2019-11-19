@@ -4,7 +4,7 @@ Welcome to the RPGCombatPrototype wiki!
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
 
-1. Add functionality to Support abilities
+1. Add Spell menu (to contain Heal)
 2. Implement AOE/Cleeve/Pierce attacks
 3. Add graphic feedback for attacks 
 4. Add Save Game functionality
