@@ -4,12 +4,10 @@ Welcome to the RPGCombatPrototype wiki!
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
 
-1. Add Spell menu (to contain Heal)
-2. Implement AOE/Cleeve/Pierce attacks
-3. Add graphic feedback for attacks 
-4. Add Save Game functionality
-5. TODO Pass
-6. Prototype more battle types (branches)
+1. Add graphic feedback for attacks 
+2. Add Save Game functionality
+3. TODO Pass
+4. Prototype more battle types (branches)
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
