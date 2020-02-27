@@ -4,7 +4,7 @@ Welcome to the RPGCombatPrototype wiki!
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
 
-1. Add graphic feedback for attacks 
+1. Add graphic feedback for receiving attacks
 2. Add Save Game functionality
 3. TODO Pass
 4. Prototype more battle types (branches)
