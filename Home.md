@@ -4,7 +4,7 @@ Welcome to the RPGCombatPrototype wiki!
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
 
-1. Add better UI for turn based battle system - need to be able to see the fight order
+1. Add better UI - Highlight HP panel when mouse over respective character
 2. Add Save Game functionality
 3. Mana resource
 4. Hero/Monster stats (which actually effect battles)
