@@ -4,14 +4,16 @@ Welcome to the RPGCombatPrototype wiki!
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
 
-1. Add better UI - Highlight HP panel when respective character is highlighted - makle it clickable too.
+1. Add better UI - Highlight HP panel when respective character is highlighted - make it clickable too.
 2. Fix Animations on Friendly creatures
-3. Add Save Game functionality
-4. Mana resource
-5. Hero/Monster stats (which actually effect battles)
-6. Hero Equipment
-7. Hero Usable Items
-8. TODO Pass
+3. Add Save file folder
+4. Add save info for complete Hero Info
+5. Add Save info for Dungeon Info
+6. Mana resource
+7. Hero/Monster stats (which actually effect battles)
+8. Hero Equipment
+9. Hero Usable Items
+10. TODO Pass
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
