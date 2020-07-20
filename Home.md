@@ -1,5 +1,14 @@
 Welcome to the RPGCombatPrototype wiki!
 
+Stages
+1. Basic Combat Prototype (Done)
+2. Basic Dungeon Generation (Done)
+3. Revised Turn-Based Combat (Done)
+4. Flesh on the Bones Update - Load/Save, Mana, Stats, Equipment (In Progress)
+5. Polish the Turd Update - Update Art/Animations, Scene Transitions, Sound FX/Music, Android Playable (Waiting...)
+6. Journey to the Surface Update - Initial World Map, Travel Between Dungeons, Initial Shop/NPCs (Waiting...)
+
+
 # TODO List
 
 * Check if can make Json class variables, hp, ability1, etc private without breaking it.
