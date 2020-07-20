@@ -6,13 +6,12 @@ Welcome to the RPGCombatPrototype wiki!
 
 1. Add better UI - Highlight HP panel when respective character is highlighted - make it clickable too.
 2. Fix Animations on Friendly creatures
-3. Add save info for complete Hero Info
-4. Add Save info for Dungeon Info
-5. Mana resource
-6. Hero/Monster stats (which actually effect battles)
-7. Hero Equipment
-8. Hero Usable Items
-9. TODO Pass
+3. Add Save info for Dungeon Info
+4. Mana resource
+5. Hero/Monster stats (which actually effect battles)
+6. Hero Equipment
+7. Hero Usable Items
+8. TODO Pass
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
