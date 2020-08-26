@@ -15,8 +15,8 @@ Stages
 
 1. Add better UI - Highlight HP panel when respective character is highlighted - make it clickable too.
 2. Fix Animations on Friendly creatures
-3. Add Save info for Dungeon Info
-4. Mana resource
+3. Check available mana before ability use
+4. Subtract mana cost after ability use
 5. Hero/Monster stats (which actually effect battles)
 6. Hero Equipment
 7. Hero Usable Items
