@@ -33,6 +33,9 @@ Met - Metabolism
 * Will Modifier - Modifies Spell Power
 * Agility Modifier - Modifies cool down after abilities
 
+Will and Strength Modifiers Simply add to Base power of the ability. 
+Agility modifier will be 10 at base, each point above or below will increase/decrease cd by 10% capped at a minimum CD of 1.
+
 ## Creature Types
 
 ### Insect
