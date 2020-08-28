@@ -26,7 +26,11 @@ Met - Metabolism
 * Mana pool        - End
 * Mana Regen       - Met
 * Damage Resist    - Tgh
-* Magic Resist     - Mys
+
+### Version 1 Stats
+* Strength Modifier - Modifies Attack Damage
+* Will Modifier - Modifies Spell Power
+* Agility Modifier - Modifies cool down after abilities
 
 ## Creature Types
 
