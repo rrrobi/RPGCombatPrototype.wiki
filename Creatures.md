@@ -7,8 +7,9 @@ With the possible Exception of a few Enemies/allies which may be used for story 
 * Creature in use by the player will effect how much 'Mana' store and Regen the player has at his/her disposal for magic.
 * Some creatures can be useful outside of combat eg. scout/mount/tracker
 
-## Creature Attributes
+## Creature Attributes 
 
+### Long term (these will shift)
 Str - Strength
 Agi - Agility
 Per - Perception
