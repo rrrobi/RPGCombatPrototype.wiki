@@ -15,9 +15,11 @@ Stages
 
 1. Add better UI - Highlight HP panel when respective character is highlighted - make it clickable too.
 2. Fix Animations on Friendly creatures
-3. Hero/Monster stats (which actually effect battles)
-4. Hero Equipment
-5. Hero Usable Items
+3. Hero Usable/Consumable Items Menu
+4. Hero potion Effects, Health/Mana
+5. Item offensive effects
+4. Consumable item rewards from battles
+5. Hero Equipment
 6. TODO Pass
 
 Replace List
