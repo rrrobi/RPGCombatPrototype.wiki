@@ -15,11 +15,10 @@ Stages
 
 1. Add better UI - Highlight HP panel when respective character is highlighted - make it clickable too.
 2. Fix Animations on Friendly creatures
-3. Consumable counts decrease as used
-4. Hero Mana potion Effects
-5. Consumable item rewards from battles
-6. Hero Equipment
-7. TODO Pass
+3. Hero Mana potion Effects
+4. Consumable item rewards from battles
+5. Hero Equipment
+6. TODO Pass
 
 Replace List
 1. Temp UI windows (don't own the rights to these)
