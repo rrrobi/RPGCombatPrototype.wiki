@@ -15,7 +15,7 @@ Stages
 
 1. Add better UI - Highlight HP panel when respective character is highlighted - make it clickable too.
 2. Fix Animations on Friendly creatures
-3. Hero Mana potion Effects
+3. Item effect modifiers
 4. Consumable item rewards from battles
 5. Hero Equipment
 6. TODO Pass
